@@ -1,9 +1,7 @@
-# Signs
-
 TrainCarts signs can perform a lot of actions:
 They are able to change the speed of trains, send a message to passengers, destroy trains or even teleport trains.
 
-## Format
+# Format
 
 This is a sign:
 ```
@@ -13,7 +11,7 @@ slowdown
 false
 ```
 
-### First Line
+## First Line
 
 The first line is surrounded by square brackets (`[` and `]`).
 The text inside the square brackets (`train` or `cart`) is the type:
@@ -27,18 +25,18 @@ Normal signs require a redstone signal to work.
 If you want a sign to be **always** active, add a `+` in front of the name (`[+cart]` or `[+train]`).
 If a sign should only be active if there is **no** redstone signal, add a `!` in front of the name (`[!cart]` or `[!train]`).
 
-#### Remote Control
+### Remote Control
 
 TrainCarts trains can be **remote controlled**.
 You need to set the *name* property of the sign using a [[property sign|Property]] to be able to remote control it.
 Now you can add the name of the train **behind** the type (for example `[train abc]`).
 The sign will now target the train.
 
-### Second Line
+## Second Line
 
 The second line is the action of the sign (for example `property`).
 
-### Third and Fourth Line
+## Third and Fourth Line
 
 The content of the third and fourth line is explained in the wiki page of each sign action.
 
