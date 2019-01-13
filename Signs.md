@@ -55,6 +55,7 @@ The content of the third and fourth line is explained in the wiki page of each s
 | [[Eject]]               | Ejects passengers.                                      | train.build.ejector                                 |
 | [[Elevator]]            | Teleports trains up or down.                            | train.build.elevator                                |
 | [[Enter]]               | Teleports nearby entities into the train.               | train.build.enter                                   |
+| [[Flipper]]             | Flip a cart 180 degrees.                                | train.build.flip                                   |
 | [[Launcher]]            | Launches trains.                                        | train.build.launcher                                |
 | [[Property]]            | Changes train properties.                               | train.build.property                                |
 | [[Spawner]]             | Spawns carts or trains.                                 | train.build.spawner [and more](Spawner#Permissions) |
