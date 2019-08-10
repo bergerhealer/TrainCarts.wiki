@@ -1,5 +1,5 @@
 ## Welcome to the TrainCarts wiki!
-<img align="right" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/70/TrainCarts_train_1.gif>
+<img align="right" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/70/TrainCarts_train_1.gif">
 
 TrainCarts is a plugin developed by Bergerkiller and features everything related to Trains of minecarts. It was initially developed to link multiple carts together, creating a moving train. The physics got improved as much as possible, with the final result: A single moving entity. The development of this plugin eventually lead to implementing a lot of features, including sign-based actions, commands, cart properties and a broad API other plugins can implement to add their own features.
 
