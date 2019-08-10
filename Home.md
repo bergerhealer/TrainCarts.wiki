@@ -1,10 +1,10 @@
 ## Welcome to the TrainCarts wiki!
-<img align="right" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/70/TrainCarts_train_1.gif">
+<img align="right" width="50%" height="50%" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/70/TrainCarts_train_1.gif">
 
-TrainCarts is a plugin developed by Bergerkiller and features everything related to Trains of minecarts. It was initially developed to link multiple carts together, creating a moving train. The physics got improved as much as possible, with the final result: A single moving entity. The development of this plugin eventually lead to implementing a lot of features, including sign-based actions, commands, cart properties and a broad API other plugins can implement to add their own features.
+TrainCarts is a plugin developed by Bergerkiller and features everything related to Trains of minecarts. It was initially developed to link multiple carts together, creating a moving train. The physics got improved as much as possible, with the final result: A single moving entity. The development of this plugin eventually lead to implementing a lot of features, including sign-based actions, commands, cart properties and a broad API other plugins can implement to add their features.
 
 ### Trains
-The first thing you will notice is that you can now connect carts together to form infinitely long trains. Every cart in this train is called a member, all members combined are called a group. Every member communicates with the group, so when the front cart hits a block, it stops the entire group. When someone pushes a cart, this pushing force is shared among all members. Therefore long trains are less responsive than short trains.
+The first thing you will notice is that you can now connect carts to form infinitely long trains. Every cart in this train is called a member, all members combined are called a group. Every member communicates with the group, so when the front cart hits a block, it stops the entire group. When someone pushes a cart, this pushing force is shared among all members. Therefore long trains are less responsive than short trains.
 Connecting carts is done with signs.
 
 ### Pathfinding
@@ -23,7 +23,7 @@ Sign systems are added to simplify the track logic of your stations. It allows y
 [[Read more...|Signs]]
 
 ### Commands
-The plugin has lots of commands you can use to alter the behavior of trains and minecarts, or to do something globally.
+The plugin has lots of commands you can use to alter the behaviour of trains and minecarts or to do something globally.
 
 [[Read more...|Commands]]
 
