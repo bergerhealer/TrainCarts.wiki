@@ -10,7 +10,7 @@ Connecting carts is done with signs.
 ### Pathfinding
 Cart pathfinding is added, which allows you to send trains across the world without ever having to change something. This is very useful for automated stations and during cave mining expeditions. Of course, it doesn't toggle all tracks automatically, that could cause strange situations. You have to manually mark the tracks that can be switched using switcher signs. Destination signs set the destinations trains can travel to.
 
-[[Read more...|Path finding]]
+[[Read more...|Pathfinding]]
 
 ### New physics
 Trains can travel on top of pressure plates and alongside ladders, adding an X-crossing and vertical rail to be used.
