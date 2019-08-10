@@ -33,6 +33,6 @@ You can install the add-on, TrainCartsBlocks, to add block-based systems to the 
 [[Read more...|ActionBlocks]]
 
 ### Resources
-* [Spigot Resource Page](https://www.spigotmc.org/resources/traincarts.8557/)
-* [Spigot Forum Page](https://www.spigotmc.org/threads/traincarts.73624/)
+* [Spigot Resource Page](https://www.spigotmc.org/resources/traincarts.39592/)
+* [Spigot Forum Page](https://www.spigotmc.org/threads/traincarts.233672/)
 * [Source Code](https://github.com/bergerhealer/TrainCarts)
