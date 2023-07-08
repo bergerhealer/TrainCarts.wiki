@@ -1,3 +1,6 @@
+## Moved
+You can find an up-to-date wiki here: https://wiki.traincarts.net/p/TrainCarts
+
 ## Welcome to the TrainCarts wiki!
 <img align="right" width="50%" height="50%" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/70/TrainCarts_train_1.gif">
 
